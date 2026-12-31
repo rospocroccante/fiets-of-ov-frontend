@@ -1,7 +1,5 @@
 # Fiets of OV — User Guide
 
-**Live app:** `https://fiets.89.125.35.116.sslip.io/`
-
 One question, answered in one screen: **should I bike, or take public transport?**
 Type where you're going; the app routes both options, checks the rain forecast along
 your ride, and tells you which one gets you there dry and fast — with both drawn on

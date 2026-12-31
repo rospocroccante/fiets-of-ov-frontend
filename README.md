@@ -1,6 +1,5 @@
 # Fiets of OV — frontend
 
-[![Deploy](https://github.com/rospocroccante/fiets-of-ov-frontend/actions/workflows/deploy.yml/badge.svg)](https://github.com/rospocroccante/fiets-of-ov-frontend/actions/workflows/deploy.yml)
 ![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
@@ -11,8 +10,6 @@
 Rain-aware bike vs public-transport advice for Amsterdam. The app routes both
 options, checks the rain along your ride, and says which one gets you there dry
 and fast — with both drawn on the map.
-
-Live: https://fiets.89.125.35.116.sslip.io/
 
 ## What it does
 
